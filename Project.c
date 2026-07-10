@@ -648,7 +648,7 @@ int main() {
         printf("\n1.Enter Blood Donor Details\n");
         printf("2.Enter Hospital Details\n");
         printf("3.Check collection of Blood\n");
-        printf("4.serch Blood by Blood Group\n");
+        printf("4. Request Blood from Blood Bank\n");
         printf("5.Exit\n");
 
 
